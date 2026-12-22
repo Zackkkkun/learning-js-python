@@ -112,13 +112,13 @@ A simple, easy-to-read guide of everything I’ve learned — with **topics**, *
    - **In simple words:** An **unordered** bag of **unique** items. It removes duplicates automatically and makes `if x in my_set:` instant.
    - **Example:**
      ```python
-     py_students = {"Ali", "Abu", "Sara", "Zack"}
-     js_students = {"Sara", "Zack", "Mika", "John"}
+     py_students = {"Ali", "Abu", "Nadia", "Zack"}
+     js_students = {"Nadia", "Zack", "Mika", "John"}
 
      py_students.add("Adam")
      py_students.discard("Bob")              # Safe remove (no crash if missing)
 
-     both = py_students & js_students        # Intersection: {"Sara", "Zack"}
+     both = py_students & js_students        # Intersection: {"Nadia", "Zack"}
      either = py_students | js_students      # Union: all unique students
      py_only = py_students - js_students     # Difference: in Python, not JS
      ```

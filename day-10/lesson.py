@@ -32,7 +32,7 @@ for item, qty in inventory.items():
 print("\n=== LEVEL 2: ADVANCED MODE ===")
 # 1. Grouping items: Junior `if k not in d: d[k] = []` vs Senior `defaultdict(list)`
 grouped: dict[str, list[str]] = defaultdict(list)
-for role, name in [("ai", "Zack"), ("backend", "Ali"), ("ai", "Sara")]:
+for role, name in [("ai", "Zack"), ("backend", "Ali"), ("ai", "Mika")]:
     grouped[role].append(name)
 print("Grouped:", dict(grouped))
 

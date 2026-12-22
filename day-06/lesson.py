@@ -21,7 +21,7 @@ print("Anyone scored 90+?:", any(s >= 90 for s in scores))
 print("Everyone passed?:", all(s >= 60 for s in scores))
 
 # Core Sequence Helpers: sorted(), zip(), min(), max(), sum()
-names = ["Zack", "Sara", "Ali"]
+names = ["Zack", "Mika", "Ali"]
 print("Sorted desc:", sorted(scores, reverse=True))
 print("Min/Max/Sum:", min(scores), max(scores), sum(scores))
 print("Zipped pairs:", list(zip(names, scores)))

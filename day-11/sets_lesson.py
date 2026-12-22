@@ -15,7 +15,7 @@ import time
 # LEVEL 1: EASY MODE (The Intuition — 30 Seconds)
 # =========================================================
 print("=== LEVEL 1: EASY MODE ===")
-guests = {"Ali", "Sara", "Zack"}
+guests = {"Ali", "Mika", "Zack"}
 guests.add("Adam")
 guests.add("Ali")       # Ignored! Sets never store duplicates
 guests.discard("Bob")   # Safe remove (no crash if Bob isn't there)
@@ -27,9 +27,9 @@ guests.discard("Bob")   # Safe remove (no crash if Bob isn't there)
 #   .remove(x)     -> remove (crashes with KeyError if missing)
 #   .pop()         -> removes & returns an arbitrary item
 #   .clear()       -> empties the set
-guests.update(["Mika", "John"])
+guests.update(["Nadia", "John"])
 print("After .update():", guests)
-print("Is Sara invited?", "Sara" in guests)
+print("Is Mika invited?", "Mika" in guests)
 
 # Remove duplicates from a list in 1 line:
 emails = ["a@x.com", "b@x.com", "a@x.com"]

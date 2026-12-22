@@ -28,15 +28,15 @@ print("Average:", get_average([80, 90, 100]), "| Empty:", get_average([]))
 # =========================================================
 print("\n=== LEVEL 2: ADVANCED MODE ===")
 # ASCII Memory Diagram:
-#   team    ──► [ ptr1 ──► ["Zack", 100], ptr2 ──► ["Sara", 95] ]
+#   team    ──► [ ptr1 ──► ["Zack", 100], ptr2 ──► ["Mika", 95] ]
 #   shallow ──► [ ptr1 (SAME inner list!), ptr2 ]
 
-team = [["Zack", 100], ["Sara", 95]]
+team = [["Zack", 100], ["Mika", 95]]
 shallow = team.copy()
 shallow[0][1] = 0
 print("PREDICT team after shallow edit:", team)  # Zack's score changed in BOTH!
 
-team = [["Zack", 100], ["Sara", 95]]
+team = [["Zack", 100], ["Mika", 95]]
 deep = copy.deepcopy(team)
 deep[0][1] = 0
 print("team after deep edit:", team, "| deep:", deep)
