@@ -144,6 +144,17 @@ A simple, easy-to-read guide of everything I’ve learned — with **topics**, *
      - `.split()` splits on spaces; `.split(",")` splits on commas.
      - `"".split()` returns `[]`, whereas `"".split(",")` returns `[""]`.
 
+9. **List & Dictionary Comprehensions**
+   - **In simple words:** 1-line assembly lines to transform and filter lists, sets, or dicts.
+   - **Example:**
+     ```python
+     clean = [s.strip().lower() for s in names if s.strip()]
+     passed = {k: v for k, v in scores.items() if v >= 60}
+     ```
+   - **Engineering Edge Cases:**
+     - `if` **after** `for` = filter (no `else`); `if/else` **before** `for` = transform.
+     - If a comprehension gets hard to read, use a normal `for` loop instead.
+
 ---
 
 ## Engineering & GitHub

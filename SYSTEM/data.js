@@ -3,23 +3,23 @@ window.SYSTEM_DATA = {
   player: "Zackkkkun",
   rank: "D-RANK · PYTHON DEVELOPER",
   level: 4,
-  xp: 1740,
+  xp: 1880,
   xpPerLevel: 500,
-  streakDays: 3,
-  studyMinutes: 55,
+  streakDays: 2,
+  studyMinutes: 80,
   goalHours: 170,
   attributes: {
-    PY: 13,
+    PY: 14,
     DEBUG: 6,
-    GIT: 7,
+    GIT: 8,
     ARCH: 3,
     AI: 0
   },
   activeQuest: {
-    title: "Day 12: List & Dictionary Comprehensions",
-    file: "day-12/comprehensions.py",
-    description: "Master concise Pythonic list & dict transformations and filtering.",
-    rewardXP: 150
+    title: "Day 13: Modules, Packages & venv",
+    file: "day-13/",
+    description: "Organize Python code into reusable modules and isolated virtual environments.",
+    rewardXP: 100
   },
   badges: [
     { name: "First Blood", desc: "Completed Day 01" },
@@ -40,7 +40,7 @@ window.SYSTEM_DATA = {
       rank: "D-RANK",
       name: "Python Developer",
       status: "current",
-      topics: ["Dictionaries (Done)", "Sets (Done)", "Tuples & Strings (Done)", "Comprehensions (Active)", "Modules & venv", "File I/O (CSV/JSON)", "OOP", "pytest & Clean Code", "Boss: Personal Tracker"]
+      topics: ["Dictionaries (Done)", "Sets (Done)", "Tuples & Strings (Done)", "Comprehensions (Done)", "Modules & venv (Active)", "File I/O (CSV/JSON)", "OOP", "pytest & Clean Code", "Boss: Personal Tracker"]
     },
     {
       id: 3,

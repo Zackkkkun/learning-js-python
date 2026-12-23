@@ -133,6 +133,17 @@ A complete, in-depth reference of every topic learned so far — covering **ment
     - F-string specifiers: `f"{pi:.2f}"`, `f"{xp:,}"`, `f"{name:>8}"`.
   - **Edge Case:** `"".split()` returns `[]`, whereas `"".split(",")` returns `[""]`!
 
+### 10. List, Set & Dictionary Comprehensions
+- **Mental Model:** A 1-line assembly line: `[transform(x) for x in items if condition]`.
+- **Three Forms:**
+  - List: `[s.strip().lower() for s in names if s.strip()]`
+  - Set: `{t.strip().lower() for t in raw_tags}`
+  - Dict: `{k: v for k, v in scores.items() if v >= 60}`
+- **Generator Expressions:** Replacing `[...]` with `(...)` computes items lazily (`O(1)` RAM instead of allocating a full list).
+- **Production Edge Cases:**
+  - `if` **after** `for` is a filter (cannot have `else`); `a if cond else b` **before** `for` is a conditional transform.
+  - Never sacrifice readability—if you need 3+ nested loops or side effects, write a normal `for` loop.
+
 ---
 
 ## Engineering & GitHub

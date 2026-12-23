@@ -6,7 +6,8 @@ Track older topics, tricky concepts, and past mistakes here so **THE SYSTEM** ca
 
 | Topic | Phase | Last Practiced | Next Review | Notes / Watch Out For |
 | :--- | :--- | :--- | :--- | :--- |
-| Dictionaries & `.get()` / `.items()` | Phase 2 (Day 10) | 2026-11-21 | 2026-11-24 | Safe key lookup vs `KeyError`, iterating keys vs items |
+| Dictionaries & `.get()` / `.items()` | Phase 2 (Day 10) | 2026-12-23 | 2026-12-27 | Safe key lookup vs `KeyError`, iterating keys vs items |
+| List & Dict Comprehensions | Phase 2 (Day 12) | 2026-12-23 | 2026-12-26 | Filter (`if` at end), `{k: v for k, v in d.items()}`, don't overwrite function parameters |
 | Exception handling (`try`/`except`) | Phase 1 (Day 08) | 2026-11-06 | Due now | Catching specific exceptions (`ValueError`, `ZeroDivisionError`) instead of bare `except` |
 | Variable scope (`local` vs `global`) | Phase 1 (Day 07) | 2026-11-06 | Due now | Returning values from functions instead of mutating globals |
 | Functions & `return` vs `print` | Phase 1 (Day 08) | 2026-11-06 | Due now | Composing functions using returned values |

@@ -13,10 +13,10 @@ My 6-phase RPG journey from Python & software engineering foundations to full-st
 | Stat | Value |
 | :--- | :--- |
 | **Rank** | **D-Rank — Python Developer** *(Phase 2)* |
-| **Level** | **Lv. 4** (`1,740 / 2,000 XP` — `[█████████░] 87%` to Lv. 5) |
-| **Total Study Time** | `0h 55m` logged *(8-Week Goal: `170h`)* |
-| **Current Streak** | 3 days (`2026-11-20` → `2026-11-22` — `1.5x XP Combo Active!`) |
-| **Attributes** | `PY: 13` · `DEBUG: 6` · `GIT: 7` · `ARCH: 3` · `AI: 0` |
+| **Level** | **Lv. 4** (`1,880 / 2,000 XP` — `[█████████░] 94%` to Lv. 5) |
+| **Total Study Time** | `1h 20m` logged *(8-Week Goal: `170h`)* |
+| **Current Streak** | 2 days (`2026-12-22` → `2026-12-23`) |
+| **Attributes** | `PY: 14` · `DEBUG: 6` · `GIT: 8` · `ARCH: 3` · `AI: 0` |
 
 ### Unlocked Badges
 - `First Blood` — Completed Day 01
@@ -41,7 +41,7 @@ My 6-phase RPG journey from Python & software engineering foundations to full-st
 - [x] Dictionaries ([day-09](day-09), [day-10](day-10))
 - [x] Sets ([day-11](day-11))
 - [x] Tuples and strings ([day-11](day-11))
-- [ ] List/dictionary comprehensions ([day-12](day-12) — in progress)
+- [x] List/dictionary comprehensions ([day-12](day-12))
 - [ ] Modules and packages
 - [ ] File handling (TXT, CSV, JSON)
 - [ ] Object-oriented programming (OOP)
@@ -115,4 +115,4 @@ My 6-phase RPG journey from Python & software engineering foundations to full-st
 | Day 09 | [day-09](day-09) | SMS-Q6 & Phase 2 dictionaries intro | — | +100 | Done |
 | Day 10 | [day-10](day-10) | Dictionaries & dictionary operations, GitHub cleanup notes | — | +100 | Done |
 | Day 11 | [day-11](day-11) | Sets, tuples & string manipulation | 55m | +240 | Done |
-| Day 12 | [day-12](day-12) | List & dictionary comprehensions | — | — | Active Quest |
+| Day 12 | [day-12](day-12) | List & dictionary comprehensions | 25m | +140 | Done |
